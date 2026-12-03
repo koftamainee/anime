@@ -1,1 +1,1 @@
-![nano](./nano.gif)
+![nano](./plink.gif)
